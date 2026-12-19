@@ -1,0 +1,184 @@
+{
+    "sets": [
+        {
+            "slug": "forest-friends",
+            "stickers": [
+                {
+                    "slug": "fox",
+                    "rarity": "common",
+                    "file": "forest-friends/fox.webp"
+                },
+                {
+                    "slug": "owl",
+                    "rarity": "common",
+                    "file": "forest-friends/owl.webp"
+                },
+                {
+                    "slug": "hedgehog",
+                    "rarity": "common",
+                    "file": "forest-friends/hedgehog.webp"
+                },
+                {
+                    "slug": "raccoon",
+                    "rarity": "common",
+                    "file": "forest-friends/raccoon.webp"
+                },
+                {
+                    "slug": "bear-cub",
+                    "rarity": "rare",
+                    "file": "forest-friends/bear-cub.webp"
+                },
+                {
+                    "slug": "bunny",
+                    "rarity": "rare",
+                    "file": "forest-friends/bunny.webp"
+                },
+                {
+                    "slug": "frog",
+                    "rarity": "epic",
+                    "file": "forest-friends/frog.webp"
+                },
+                {
+                    "slug": "golden-stag",
+                    "rarity": "legendary",
+                    "file": "forest-friends/golden-stag.webp"
+                }
+            ]
+        },
+        {
+            "slug": "space-cadets",
+            "stickers": [
+                {
+                    "slug": "rocket",
+                    "rarity": "common",
+                    "file": "space-cadets/rocket.webp"
+                },
+                {
+                    "slug": "astronaut-helmet",
+                    "rarity": "common",
+                    "file": "space-cadets/astronaut-helmet.webp"
+                },
+                {
+                    "slug": "ringed-planet",
+                    "rarity": "common",
+                    "file": "space-cadets/ringed-planet.webp"
+                },
+                {
+                    "slug": "ufo",
+                    "rarity": "common",
+                    "file": "space-cadets/ufo.webp"
+                },
+                {
+                    "slug": "moon-face",
+                    "rarity": "rare",
+                    "file": "space-cadets/moon-face.webp"
+                },
+                {
+                    "slug": "comet",
+                    "rarity": "rare",
+                    "file": "space-cadets/comet.webp"
+                },
+                {
+                    "slug": "alien-buddy",
+                    "rarity": "epic",
+                    "file": "space-cadets/alien-buddy.webp"
+                },
+                {
+                    "slug": "supernova",
+                    "rarity": "legendary",
+                    "file": "space-cadets/supernova.webp"
+                }
+            ]
+        },
+        {
+            "slug": "snack-attack",
+            "stickers": [
+                {
+                    "slug": "taco",
+                    "rarity": "common",
+                    "file": "snack-attack/taco.webp"
+                },
+                {
+                    "slug": "donut",
+                    "rarity": "common",
+                    "file": "snack-attack/donut.webp"
+                },
+                {
+                    "slug": "sushi-roll",
+                    "rarity": "common",
+                    "file": "snack-attack/sushi-roll.webp"
+                },
+                {
+                    "slug": "pizza-slice",
+                    "rarity": "common",
+                    "file": "snack-attack/pizza-slice.webp"
+                },
+                {
+                    "slug": "coffee-cup",
+                    "rarity": "rare",
+                    "file": "snack-attack/coffee-cup.webp"
+                },
+                {
+                    "slug": "avocado",
+                    "rarity": "rare",
+                    "file": "snack-attack/avocado.webp"
+                },
+                {
+                    "slug": "ice-cream-cone",
+                    "rarity": "epic",
+                    "file": "snack-attack/ice-cream-cone.webp"
+                },
+                {
+                    "slug": "golden-pancake-stack",
+                    "rarity": "legendary",
+                    "file": "snack-attack/golden-pancake-stack.webp"
+                }
+            ]
+        },
+        {
+            "slug": "forum-life",
+            "stickers": [
+                {
+                    "slug": "first",
+                    "rarity": "common",
+                    "file": "forum-life/first.webp"
+                },
+                {
+                    "slug": "plus-one",
+                    "rarity": "common",
+                    "file": "forum-life/plus-one.webp"
+                },
+                {
+                    "slug": "bump",
+                    "rarity": "common",
+                    "file": "forum-life/bump.webp"
+                },
+                {
+                    "slug": "tldr",
+                    "rarity": "common",
+                    "file": "forum-life/tldr.webp"
+                },
+                {
+                    "slug": "lurker",
+                    "rarity": "rare",
+                    "file": "forum-life/lurker.webp"
+                },
+                {
+                    "slug": "404",
+                    "rarity": "rare",
+                    "file": "forum-life/404.webp"
+                },
+                {
+                    "slug": "mod-hammer",
+                    "rarity": "epic",
+                    "file": "forum-life/mod-hammer.webp"
+                },
+                {
+                    "slug": "thread-legend",
+                    "rarity": "legendary",
+                    "file": "forum-life/thread-legend.webp"
+                }
+            ]
+        }
+    ]
+}

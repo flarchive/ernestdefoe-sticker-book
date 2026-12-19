@@ -1,0 +1,6 @@
+/tests export-ignore
+/.github export-ignore
+/phpstan.neon export-ignore
+/screenshots export-ignore
+/art export-ignore
+/CLAUDE.md export-ignore
